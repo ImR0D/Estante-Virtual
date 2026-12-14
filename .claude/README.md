@@ -21,7 +21,7 @@ Objetivo do projeto: **prática de programação**. O código é escrito à mão
 3. Buscar e filtrar o acervo.
 4. Avaliar e anotar livros lidos.
 5. Consumo de um mock de API (json-server ou similar) simulando o backend futuro **[a confirmar]**.
-6. Interface multilíngue: inglês americano (en-US, padrão), com português (pt-BR) e espanhol (es) selecionáveis pela interface posteriormente.
+6. Interface multilíngue: inglês americano (en-US, padrão), com português (pt-BR) e espanhol (es) selecionáveis pelo usuário em um seletor de idioma (ver constituição, seção 7).
 
 ### Fora do escopo (por ora)
 
