@@ -34,11 +34,11 @@
             "scripts": []
           },
           "configurations": {
-            "en-US": {
+            "en": {
               "localize": false
             },
-            "pt-BR": {
-              "localize": ["pt-BR"]
+            "pt": {
+              "localize": ["pt"]
             },
             "es": {
               "localize": ["es"]
@@ -76,20 +76,20 @@
             "development": {
               "buildTarget": "estante-virtual:build:development"
             },
-            "prod:en-US": {
-              "buildTarget": "estante-virtual:build:production,en-US"
+            "prod:en": {
+              "buildTarget": "estante-virtual:build:production,en"
             },
-            "prod:pt-BR": {
-              "buildTarget": "estante-virtual:build:production,pt-BR"
+            "prod:pt": {
+              "buildTarget": "estante-virtual:build:production,pt"
             },
             "prod:es": {
               "buildTarget": "estante-virtual:build:production,es"
             },
-            "dev:en-US": {
-              "buildTarget": "estante-virtual:build:development,en-US"
+            "dev:en": {
+              "buildTarget": "estante-virtual:build:development,en"
             },
-            "dev:pt-BR": {
-              "buildTarget": "estante-virtual:build:development,pt-BR"
+            "dev:pt": {
+              "buildTarget": "estante-virtual:build:development,pt"
             },
             "dev:es": {
               "buildTarget": "estante-virtual:build:development,es"
@@ -103,7 +103,7 @@
             "buildTarget": "estante-virtual:build",
             "format": "xliff2",
             "outputPath": "src/locales",
-            "targetFiles": ["messages.pt-BR.xlf", "messages.es.xlf"]
+            "targetFiles": ["messages.pt.xlf", "messages.es.xlf"]
           }
         },
         "test": {
@@ -128,9 +128,9 @@
         }
       },
       "i18n": {
-        "sourceLocale": "en-US",
+        "sourceLocale": "en",
         "locales": {
-          "pt-BR": "src/locales/messages.pt-BR.xlf",
+          "pt": "src/locales/messages.pt.xlf",
           "es": "src/locales/messages.es.xlf"
         }
       }
