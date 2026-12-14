@@ -11,9 +11,9 @@
 | Node.js | 22.23.1 (x64) |
 | npm | 10.9.8 |
 | Linguagem | TypeScript em modo estrito |
-| Internacionalização | Obrigatória e aplicada a toda a interface; en (padrão); pt-BR e es selecionáveis pela interface (seletor a ser entregue posteriormente) |
+| Internacionalização | Obrigatória e aplicada a toda a interface; en-US (padrão); pt-BR e es selecionáveis pela interface (seletor a ser entregue posteriormente) |
 | Biblioteca de i18n | Localização nativa do Angular (pacote oficial de localização), com um build por idioma e traduções em XLIFF 2 **[a confirmar]** |
-| Idiomas implementados | Idioma-fonte en-US; traduções pt-BR e es. Alinhados à constituição: o padrão en corresponde ao idioma-fonte en-US (código de região a confirmar **[a confirmar]**) |
+| Idiomas implementados | Idioma-fonte en-US; traduções pt-BR e es. Alinhados à constituição: o padrão en-US corresponde ao idioma-fonte implementado |
 | Idioma do código | Inglês, sem mistura com português |
 | Dados no MVP | Mock de API (json-server ou similar) **[a confirmar]** |
 
@@ -39,7 +39,7 @@ Observação: as versões de Node e npm foram informadas pelo desenvolvedor e de
 
 ## Decisões pendentes
 
-- Definir como o seletor de idioma conciliará a troca de idioma com builds separados por idioma (constituição, seção 7) e se o código do idioma padrão é en ou en-US.
+- Definir como o seletor de idioma conciliará a troca de idioma com builds separados por idioma (constituição, seção 7).
 - Biblioteca de componentes/estilos (Angular Material, outra ou CSS próprio).
 - Ferramenta de lint, formatação e hook de pré-commit.
 - Versão do PostgreSQL e estratégia de migrações.

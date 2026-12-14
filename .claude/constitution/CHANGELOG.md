@@ -34,3 +34,6 @@ Constituição (seção 7, itens 1 e 3) passou a prever o espanhol (es) como ter
 
 ## 2026-12-14 12:58 — Inglês definido como idioma padrão
 Constituição (seção 7, item 1), README e STACK passaram a definir o inglês (en) como idioma padrão da interface; português (pt-BR) e espanhol (es) serão selecionáveis pelo usuário por meio de um seletor de idioma na interface, a ser entregue posteriormente. Isso alinha a especificação ao idioma-fonte já implementado (en-US) e substitui a definição anterior de pt-BR como padrão. Permanecem **[a confirmar]**: se o código do idioma padrão é en ou en-US, e como o seletor conciliará a troca de idioma com builds separados por idioma.
+
+## 2026-12-14 13:00 — Código do idioma padrão definido como en-US
+Constituição (seção 7, itens 1 e 3), README, STACK e a skill /feature-review-constitution passaram a definir o código do idioma padrão como en-US (inglês americano), também idioma-fonte dos textos; os textos novos só estão prontos quando existirem em en-US, pt-BR e es. Removida da STACK a pendência sobre o código do idioma (en ou en-US). Permanece pendente como o seletor de idioma conciliará a troca com builds separados por idioma.

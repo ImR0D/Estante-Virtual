@@ -21,7 +21,7 @@ Objetivo do projeto: **prática de programação**. O código é escrito à mão
 3. Buscar e filtrar o acervo.
 4. Avaliar e anotar livros lidos.
 5. Consumo de um mock de API (json-server ou similar) simulando o backend futuro **[a confirmar]**.
-6. Interface multilíngue: inglês (en, padrão), com português (pt-BR) e espanhol (es) selecionáveis pela interface posteriormente.
+6. Interface multilíngue: inglês americano (en-US, padrão), com português (pt-BR) e espanhol (es) selecionáveis pela interface posteriormente.
 
 ### Fora do escopo (por ora)
 
@@ -90,7 +90,7 @@ Fluxo principal: *Estante → Novo livro → Formulário → Salvar → volta à
 - Estados vazios amigáveis (estante vazia, busca sem resultado).
 - Acessibilidade básica: navegação por teclado e rótulos nos campos.
 - Dados sobrevivem ao recarregar a página (garantido pelo mock de API).
-- Nenhum texto fixo nas telas: toda a aplicação é acoplada ao i18n e todo texto exibido vem de recursos de tradução (pt-BR, en e es); datas e números seguem o idioma ativo.
+- Nenhum texto fixo nas telas: toda a aplicação é acoplada ao i18n e todo texto exibido vem de recursos de tradução (en-US, pt-BR e es); datas e números seguem o idioma ativo.
 - Todo código (identificadores, comentários, commits, branches) é escrito em inglês, sem mistura com português.
 - Qualidade de código conforme a [constituição](constitution/CONSTITUTION.md): tipagem estrita, Clean Code/SOLID, lint e formatação automáticos.
 

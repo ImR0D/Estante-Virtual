@@ -40,9 +40,9 @@ O projeto é tratado como peça de portfólio. Toda decisão deve responder: *"i
 
 ## 7. Idioma e internacionalização
 
-1. A interface é **multilíngue (i18n)** desde o início, com **inglês (en)** como idioma padrão. **Português (pt-BR)** e **espanhol (es)** são idiomas selecionáveis pelo usuário por meio da interface (seletor de idioma), a ser entregue posteriormente.
+1. A interface é **multilíngue (i18n)** desde o início, com **inglês americano (en-US)** como idioma padrão e idioma-fonte dos textos. **Português (pt-BR)** e **espanhol (es)** são idiomas selecionáveis pelo usuário por meio da interface (seletor de idioma), a ser entregue posteriormente.
 2. Toda a interface da aplicação deve estar acoplada ao i18n: nenhum texto exibido ao usuário (rótulos, botões, mensagens de erro, estados vazios, títulos, textos de acessibilidade) pode ficar fixo; tudo vem de recursos de tradução e muda conforme o idioma ativo, sem recarregar o trabalho de cada tela.
-3. Qualquer texto novo na interface só é considerado pronto quando existir em pt-BR, en e es.
+3. Qualquer texto novo na interface só é considerado pronto quando existir em en-US, pt-BR e es.
 4. Datas, números e formatos respeitam o idioma ativo.
 5. **Todo código deve ser escrito em inglês, sem misturar português e inglês:** identificadores (variáveis, funções, classes, arquivos, pastas, rotas), comentários, mensagens de commit e nomes de branches. Termos de domínio também são em inglês (ex.: livro = book, estante = shelf). O português fica restrito à documentação/especificações e aos recursos de tradução da interface.
 6. Documentação e especificações: em português.
