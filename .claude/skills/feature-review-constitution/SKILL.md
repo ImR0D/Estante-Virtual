@@ -22,7 +22,7 @@ Esta skill **somente revisa e relata**. Nunca escreve, altera ou corrige código
 
 1. **Delimitar o alvo:** identificar a branch da feature e todas as alterações dela em relação à `main`.
 2. **Ler as referências:** constituição, stack, README (requisitos e regras de negócio) e o AGENTS.md.
-3. **Verificar compilação e qualidade automática:** executar a compilação do projeto e as verificações de lint e formatação definidas na stack. Registrar qualquer erro ou aviso relevante, com arquivo e local. Se alguma ferramenta ainda não estiver definida ou instalada, informar como limitação, não como aprovação.
+3. **Verificar compilação e qualidade automática:** executar a compilação do projeto e as verificações de lint e formatação definidas na stack. Registrar qualquer erro ou aviso relevante, com arquivo e local. Lint e formatação: enquanto a stack não definir nenhuma ferramenta, essa verificação não bloqueia e as alterações passam (registrar apenas como observação, nunca como problema). A partir do momento em que a stack definir a ferramenta, executá-la e exigir que o código siga a formatação dela; código fora da formatação é apontado como violação da constituição (seção 4, item 4) e impede o veredito "aprovada". Se a ferramenta estiver definida mas não instalada, informar como limitação, não como aprovação.
 4. **Revisar conformidade com a constituição**, item a item:
    - Tipagem estrita, sem `any` ou equivalente.
    - Clean Code e SOLID.

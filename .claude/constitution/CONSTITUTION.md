@@ -23,7 +23,7 @@ O projeto é tratado como peça de portfólio. Toda decisão deve responder: *"i
 1. **Tipagem estrita:** proibido o tipo `any` ou equivalente que desligue a checagem de tipos; modo estrito sempre ativo, no frontend e no backend.
 2. **Clean Code:** nomes claros e reveladores, funções e classes pequenas, sem duplicação, sem código morto, comentários só para explicar o *porquê*.
 3. **SOLID:** responsabilidade única, dependência de abstrações e baixo acoplamento.
-4. **Padronização automática:** lint e formatação obrigatórios; código que não passa nas verificações não é commitado.
+4. **Padronização automática:** lint e formatação obrigatórios; código que não passa nas verificações não é commitado. Enquanto a [STACK](STACK.md) não definir a ferramenta, a verificação não bloqueia e as alterações passam; definida a ferramenta, o código deve seguir a formatação dela, e o desvio é apontado como violação na revisão.
 
 ## 5. Testes
 

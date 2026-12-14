@@ -35,7 +35,7 @@ Observação: as versões de Node e npm foram informadas pelo desenvolvedor e de
 
 ## Ferramentas de qualidade
 
-- Lint e formatação automáticos, obrigatórios (ferramentas específicas **[a confirmar]**).
+- Lint e formatação automáticos, obrigatórios (ferramentas específicas **[a confirmar]**). Até a definição da ferramenta, a verificação não bloqueia; depois dela, o código segue a formatação definida (constituição, seção 4, item 4).
 - Conventional Commits (ver constituição, seção 8).
 
 ## Decisões pendentes
