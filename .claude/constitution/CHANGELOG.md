@@ -1,0 +1,24 @@
+# Changelog das especificações
+
+> Registra toda alteração na constituição, na stack e nas especificações. Regras de uso estão no [AGENTS.md](../AGENTS.md).
+
+## 2026-12-14 10:24 — Criação da constituição e da stack
+Criadas a pasta `constitution` com CONSTITUTION.md, STACK.md e este CHANGELOG.md. Definidos princípio de qualidade profissional, regras de qualidade de código, i18n (pt-BR e en), fluxo Git com Conventional Commits, evolução MVP com mock de API para backend .NET 10 e PostgreSQL, e stack inicial Angular CLI 19.2.5.
+
+## 2026-12-14 10:24 — Regra de changelog propagada aos agentes
+AGENTS.md e README.md passaram a exigir que todo agente registre no CHANGELOG.md qualquer alteração de constituição, stack ou especificações, com data/hora, título e descrição resumida.
+
+## 2026-12-14 10:27 — README alinhado à constituição
+Escopo do MVP passou a prever mock de API e i18n (pt-BR e en); backend real movido para Fase 2; persistência local substituída pelo mock; adicionados requisitos não funcionais de i18n e qualidade de código; questão em aberto de persistência trocada pela escolha do mock e contrato da API.
+
+## 2026-12-14 10:29 — Código em inglês e i18n em toda a interface
+Constituição (seção 7), README e STACK definem que todo código, comentários, commits e branches são em inglês, sem mistura com português, e que toda a interface é acoplada ao i18n (nenhum texto fixo; novo texto só pronto com pt-BR e en). Removida a questão em aberto sobre idioma dos identificadores.
+
+## 2026-12-14 10:42 — Skills /commit e /code-review
+Criada a pasta `skills` com `/commit` (commits separados por contexto, em worktrees/branches `feature/nome-com-hifen`, verificação de atualização da branch antes do sync) e `/code-review` (revisão após o envio: conformidade com constituição e especificação, erros e compilação; somente relata). Constituição (seção 8), AGENTS.md e README atualizados com as referências.
+
+## 2026-12-14 10:45 — Skill /code-review renomeada
+A skill `/code-review` foi renomeada para `/feature-review-constitution` (pasta `skills/feature-review-constitution`). Atualizadas as referências em AGENTS.md, README.md, constituição (seção 8) e na skill /commit. Entradas anteriores do changelog preservam o nome antigo por serem histórico.
+
+## 2026-12-14 10:55 — Exceção EX01: template padrão do Angular
+Registrada na constituição (seção 12) a exceção EX01: o template padrão gerado pelo Angular CLI, no primeiro commit real da aplicação, é isento das regras de i18n e de limpeza do scaffold. Vale só para esse commit; os módulos serão definidos em sequência e substituirão o template.
