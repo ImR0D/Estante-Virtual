@@ -76,13 +76,22 @@
             "development": {
               "buildTarget": "estante-virtual:build:development"
             },
-            "en-US": {
+            "prod:en-US": {
+              "buildTarget": "estante-virtual:build:production,en-US"
+            },
+            "prod:pt-BR": {
+              "buildTarget": "estante-virtual:build:production,pt-BR"
+            },
+            "prod:es": {
+              "buildTarget": "estante-virtual:build:production,es"
+            },
+            "dev:en-US": {
               "buildTarget": "estante-virtual:build:development,en-US"
             },
-            "pt-BR": {
+            "dev:pt-BR": {
               "buildTarget": "estante-virtual:build:development,pt-BR"
             },
-            "es": {
+            "dev:es": {
               "buildTarget": "estante-virtual:build:development,es"
             }
           },
