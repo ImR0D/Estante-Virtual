@@ -35,7 +35,7 @@
           },
           "configurations": {
             "en-US": {
-              "localize": ["en-US"]
+              "localize": false
             },
             "pt-BR": {
               "localize": ["pt-BR"]
@@ -75,6 +75,15 @@
             },
             "development": {
               "buildTarget": "estante-virtual:build:development"
+            },
+            "en-US": {
+              "buildTarget": "estante-virtual:build:development,en-US"
+            },
+            "pt-BR": {
+              "buildTarget": "estante-virtual:build:development,pt-BR"
+            },
+            "es": {
+              "buildTarget": "estante-virtual:build:development,es"
             }
           },
           "defaultConfiguration": "development"
@@ -85,11 +94,7 @@
             "buildTarget": "estante-virtual:build",
             "format": "xliff2",
             "outputPath": "src/locales",
-            "targetFiles": [
-              "messages.xlf",
-              "messages.pt-BR.xlf",
-              "messages.es.xlf"
-            ]
+            "targetFiles": ["messages.pt-BR.xlf", "messages.es.xlf"]
           }
         },
         "test": {
@@ -116,7 +121,6 @@
       "i18n": {
         "sourceLocale": "en-US",
         "locales": {
-          "en-US": "src/locales/messages.xlf",
           "pt-BR": "src/locales/messages.pt-BR.xlf",
           "es": "src/locales/messages.es.xlf"
         }
