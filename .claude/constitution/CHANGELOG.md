@@ -28,3 +28,9 @@ Registrada a decisão, já implementada na branch `feature/i18n-setup`, de usar 
 
 ## 2026-12-14 12:54 — STACK atualizada com a decisão de i18n
 A STACK passou a registrar a localização nativa do Angular como biblioteca de i18n (build por idioma, traduções em XLIFF 2) e os idiomas implementados (fonte en-US; traduções pt-BR e es), ambos marcados **[a confirmar]**. A decisão pendente "Biblioteca de i18n do Angular" foi substituída pela pendência de confirmar idioma-fonte, inclusão do es e a troca de idioma com builds separados. A constituição não foi alterada.
+
+## 2026-12-14 12:56 — Espanhol (es) adicionado como idioma da interface
+Constituição (seção 7, itens 1 e 3) passou a prever o espanhol (es) como terceiro idioma, além de pt-BR (padrão) e en; todo texto novo só está pronto quando existir em pt-BR, en e es. README (requisito de interface multilíngue e requisitos não funcionais), STACK (linha de internacionalização, idiomas implementados e decisões pendentes) e a skill /feature-review-constitution (verificação de i18n) foram alinhados. Permanecem **[a confirmar]** o idioma-fonte en-US versus o padrão pt-BR e a troca de idioma com builds separados.
+
+## 2026-12-14 12:58 — Inglês definido como idioma padrão
+Constituição (seção 7, item 1), README e STACK passaram a definir o inglês (en) como idioma padrão da interface; português (pt-BR) e espanhol (es) serão selecionáveis pelo usuário por meio de um seletor de idioma na interface, a ser entregue posteriormente. Isso alinha a especificação ao idioma-fonte já implementado (en-US) e substitui a definição anterior de pt-BR como padrão. Permanecem **[a confirmar]**: se o código do idioma padrão é en ou en-US, e como o seletor conciliará a troca de idioma com builds separados por idioma.
