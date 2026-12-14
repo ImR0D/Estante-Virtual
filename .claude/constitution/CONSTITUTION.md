@@ -40,18 +40,19 @@ O projeto é tratado como peça de portfólio. Toda decisão deve responder: *"i
 
 ## 7. Idioma e internacionalização
 
-1. A interface é **multilíngue (i18n)** desde o início, com **inglês americano (en-US)** como idioma padrão e idioma-fonte dos textos. **Português (pt-BR)** e **espanhol (es)** são idiomas selecionáveis pelo usuário por meio do seletor de idioma (item 7).
+1. A interface é **multilíngue (i18n)** desde o início, com **inglês americano (en-US)** como idioma padrão e idioma-fonte dos textos. **Português (pt-BR)** e **espanhol (es)** são idiomas selecionáveis pelo usuário por meio da barra de configurações e das rotas por idioma (item 7).
 2. Toda a interface da aplicação deve estar acoplada ao i18n: nenhum texto exibido ao usuário (rótulos, botões, mensagens de erro, estados vazios, títulos, textos de acessibilidade) pode ficar fixo; tudo vem de recursos de tradução e muda conforme o idioma escolhido pelo usuário. O idioma é definido pelo usuário; a aplicação não impõe troca instantânea, e a troca pode recarregar a aplicação.
 3. Qualquer texto novo na interface só é considerado pronto quando existir em en-US, pt-BR e es.
 4. Datas, números e formatos respeitam o idioma ativo.
 5. **Todo código deve ser escrito em inglês, sem misturar português e inglês:** identificadores (variáveis, funções, classes, arquivos, pastas, rotas), comentários, mensagens de commit e nomes de branches. Termos de domínio também são em inglês (ex.: livro = book, estante = shelf). O português fica restrito à documentação/especificações e aos recursos de tradução da interface.
 6. Documentação e especificações: em português.
-7. **Seletor de idioma:**
-   1. A interface oferece um seletor de idioma com as opções en-US, pt-BR e es, cada uma identificada pelo próprio nome no seu idioma (ex.: English (US), Português (Brasil), Español), visível em qualquer tela e operável por teclado.
-   2. A primeira execução, e qualquer execução sem escolha do usuário, usa en-US; o idioma do navegador ou do sistema não altera o padrão.
-   3. A escolha do usuário prevalece sobre o padrão e é lembrada nas visitas seguintes, no mesmo navegador **[a confirmar]**.
-   4. Ao trocar de idioma, a aplicação passa a exibir toda a interface, datas e números no idioma escolhido. A troca pode recarregar a aplicação, e os dados do usuário não podem ser perdidos **[a confirmar]**.
-   5. Se faltar tradução de um texto no idioma escolhido, a interface exibe o texto em en-US em vez de ficar vazia.
+7. **Seletor de idioma e rotas por idioma:**
+   1. O idioma é escolhido pelo usuário por uma ação na barra de configurações do menu da aplicação, que oferece as opções en-US, pt-BR e es, cada uma identificada pelo próprio nome no seu idioma (ex.: English (US), Português (Brasil), Español). A barra é operável por teclado.
+   2. O idioma é definido pela rota de acesso: o prefixo `/ptBR` seleciona o português (pt-BR) e `/es` seleciona o espanhol; a rota sem prefixo usa o idioma padrão, en-US. O idioma do navegador ou do sistema não altera o padrão.
+   3. A escolha **não é salva no cliente** (sem armazenamento local, cookies ou equivalentes): o idioma vale para a rota acessada, e voltar a um idioma depende de acessar a rota correspondente.
+   4. Cada idioma é servido pelo seu próprio build; escolher um idioma no seletor leva o usuário à rota desse idioma, o que recarrega a aplicação. Toda a interface, datas e números aparecem no idioma da rota.
+   5. Ao trocar de idioma, o usuário permanece na mesma tela (equivalente da rota atual no novo idioma) **[a confirmar]**, e os dados já gravados não são perdidos; rascunhos de formulário não enviados podem ser perdidos na recarga **[a confirmar]**.
+   6. Se faltar tradução de um texto no idioma da rota, a interface exibe o texto em en-US em vez de ficar vazia.
 
 ## 8. Fluxo de versionamento
 
