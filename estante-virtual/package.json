@@ -4,12 +4,26 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
+    "start:dev:en": "ng serve --build-target=estante-virtual:build:development,en",
+    "start:dev:pt": "ng serve --build-target=estante-virtual:build:development,pt",
+    "start:dev:es": "ng serve --build-target=estante-virtual:build:development,es",
+    "start:prod:en": "ng serve --build-target=estante-virtual:build:production,en",
+    "start:prod:pt": "ng serve --build-target=estante-virtual:build:production,pt",
+    "start:prod:es": "ng serve --build-target=estante-virtual:build:production,es",
     "build": "ng build",
+    "build:dev:en": "ng build --configuration=development,en",
+    "build:dev:pt": "ng build --configuration=development,pt",
+    "build:dev:es": "ng build --configuration=development,es",
+    "build:prod:en": "ng build --configuration=production,en",
+    "build:prod:pt": "ng build --configuration=production,pt",
+    "build:prod:es": "ng build --configuration=production,es",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "i18n": "ng extract-i18n"
   },
   "private": true,
   "dependencies": {
+    "@angular/cdk": "^19.2.19",
     "@angular/common": "^19.2.0",
     "@angular/compiler": "^19.2.0",
     "@angular/core": "^19.2.0",
@@ -25,6 +39,7 @@
     "@angular-devkit/build-angular": "^19.2.5",
     "@angular/cli": "^19.2.5",
     "@angular/compiler-cli": "^19.2.0",
+    "@angular/localize": "^19.2.25",
     "@types/jasmine": "~5.1.0",
     "jasmine-core": "~5.6.0",
     "karma": "~6.4.0",
@@ -32,6 +47,7 @@
     "karma-coverage": "~2.2.0",
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.1.0",
+    "ng-extract-i18n-merge": "^2.15.1",
     "typescript": "~5.7.2"
   }
 }
