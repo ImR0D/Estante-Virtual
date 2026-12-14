@@ -74,3 +74,9 @@ O projeto é tratado como peça de portfólio. Toda decisão deve responder: *"i
 - Cobertura e tipos de teste a partir da Fase 2.
 - Política de segurança e privacidade de dados quando houver backend e autenticação.
 - Padrão de acessibilidade alvo (ex.: nível WCAG).
+
+## 12. Exceções registradas
+
+Exceções às regras desta constituição só valem se registradas aqui, com escopo definido, e também no [CHANGELOG.md](CHANGELOG.md).
+
+- **EX01 — Template padrão do Angular (2026-12-14):** o projeto gerado pelo Angular CLI, versionado em `feature/angular-app-setup` como primeiro commit real da aplicação, fica isento das regras de i18n (texto fixo na página de boas-vindas, idioma e título do `index.html`) e das sugestões de limpeza do scaffold (README genérico, arquivos de editor). A exceção vale **somente** para esse commit; os módulos serão definidos em sequência e substituirão o template, e a partir deles todas as regras voltam a valer integralmente. Revisões não devem apontar o template como violação.

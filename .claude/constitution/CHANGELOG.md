@@ -19,3 +19,6 @@ Criada a pasta `skills` com `/commit` (commits separados por contexto, em worktr
 
 ## 2026-12-14 10:45 — Skill /code-review renomeada
 A skill `/code-review` foi renomeada para `/feature-review-constitution` (pasta `skills/feature-review-constitution`). Atualizadas as referências em AGENTS.md, README.md, constituição (seção 8) e na skill /commit. Entradas anteriores do changelog preservam o nome antigo por serem histórico.
+
+## 2026-12-14 10:55 — Exceção EX01: template padrão do Angular
+Registrada na constituição (seção 12) a exceção EX01: o template padrão gerado pelo Angular CLI, no primeiro commit real da aplicação, é isento das regras de i18n e de limpeza do scaffold. Vale só para esse commit; os módulos serão definidos em sequência e substituirão o template.
