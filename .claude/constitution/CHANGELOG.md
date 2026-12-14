@@ -22,3 +22,6 @@ A skill `/code-review` foi renomeada para `/feature-review-constitution` (pasta 
 
 ## 2026-12-14 10:55 — Exceção EX01: template padrão do Angular
 Registrada na constituição (seção 12) a exceção EX01: o template padrão gerado pelo Angular CLI, no primeiro commit real da aplicação, é isento das regras de i18n e de limpeza do scaffold. Vale só para esse commit; os módulos serão definidos em sequência e substituirão o template.
+
+## 2026-12-14 12:53 — Decisão de i18n: localização nativa do Angular
+Registrada a decisão, já implementada na branch `feature/i18n-setup`, de usar a localização nativa do Angular (pacote de localização oficial) em vez de biblioteca de terceiros, resolvendo a decisão pendente "Biblioteca de i18n do Angular" da STACK. A aplicação é compilada uma vez por idioma, com arquivos de tradução no formato XLIFF 2 na pasta de traduções do projeto e extração automática que mescla as traduções existentes. Idioma-fonte: en-US; idiomas com tradução: pt-BR e es. Pontos **[a confirmar]**: (1) a constituição define pt-BR como padrão e en como segundo idioma, mas o idioma-fonte implementado é en-US; (2) o idioma es não consta na constituição; (3) como a troca de idioma é feita por build separado, a regra de mudar o idioma "sem recarregar" (seção 7) precisa ser reavaliada. STACK e constituição ainda não foram alteradas.
