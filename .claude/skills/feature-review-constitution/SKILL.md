@@ -27,7 +27,7 @@ Esta skill **somente revisa e relata**. Nunca escreve, altera ou corrige código
    - Tipagem estrita, sem `any` ou equivalente.
    - Clean Code e SOLID.
    - Todo código em inglês, sem mistura com português.
-   - Interface totalmente acoplada ao i18n: nenhum texto fixo; textos existentes em en-US, pt-BR e es-ES.
+   - Interface totalmente acoplada ao i18n: nenhum texto fixo; textos existentes em en, pt e es.
    - Branch e commits no padrão (branch `feature/nome-com-hifen`; Conventional Commits em inglês; um contexto por commit).
    - Uso do mock de API conforme a fase atual, sem decisões que contrariem a stack.
    - Responsividade, acessibilidade básica, estados vazios e mensagens de erro claras.

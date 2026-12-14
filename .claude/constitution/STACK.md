@@ -11,9 +11,10 @@
 | Node.js | 22.23.1 (x64) |
 | npm | 10.9.8 |
 | Linguagem | TypeScript em modo estrito |
-| Internacionalização | Obrigatória e aplicada a toda a interface; en-US (padrão); pt-BR e es-ES selecionáveis pela interface (barra de configurações e rotas por idioma, conforme constituição, seção 7, item 7; a ser entregue posteriormente) |
+| Internacionalização | Obrigatória e aplicada a toda a interface; en (padrão); pt e es selecionáveis pela interface (barra de configurações e rotas por idioma, conforme constituição, seção 7, item 7; a ser entregue posteriormente) |
 | Biblioteca de i18n | Localização nativa do Angular (pacote oficial de localização), com um build por idioma e traduções em XLIFF 2 **[a confirmar]** |
-| Idiomas implementados | Idioma-fonte en-US; traduções pt-BR e es-ES. Alinhados à constituição: o padrão en-US corresponde ao idioma-fonte implementado |
+| Idiomas implementados | Idioma-fonte en; traduções pt e es. Alinhados à constituição: o padrão en corresponde ao idioma-fonte implementado |
+| Publicação por idioma | Um build por idioma, cada um em servidor próprio (contêineres Docker ou equivalentes); a troca de idioma muda a rota para o build correspondente (constituição, seção 7, item 7) |
 | Idioma do código | Inglês, sem mistura com português |
 | Dados no MVP | Mock de API (json-server ou similar) **[a confirmar]** |
 
@@ -39,7 +40,7 @@ Observação: as versões de Node e npm foram informadas pelo desenvolvedor e de
 
 ## Decisões pendentes
 
-- Definir como os builds por idioma serão publicados e servidos sob as rotas por idioma (/pt-BR, /es-ES e sem prefixo para en-US, com redirecionamento de idiomas sem tradução para a rota padrão), incluindo o comportamento de rotas internas ao trocar de idioma (constituição, seção 7, item 7).
+- Definir como o roteamento direcionará cada prefixo de idioma (/pt, /es e a rota padrão en) ao servidor do build correspondente,, considerando que a rota padrão aceita /en ou nenhum prefixo (constituição, seção 7, item 7).
 - Biblioteca de componentes/estilos (Angular Material, outra ou CSS próprio).
 - Ferramenta de lint, formatação e hook de pré-commit.
 - Versão do PostgreSQL e estratégia de migrações.
