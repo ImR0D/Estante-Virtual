@@ -1,0 +1,7 @@
+@use "../../../breakpoints" as b;
+
+@include b.respond-to(xs) {
+  * {
+    background-color: #ff0;
+  }
+}
