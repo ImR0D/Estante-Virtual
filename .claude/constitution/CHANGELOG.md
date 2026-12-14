@@ -55,3 +55,6 @@ Constituição (seção 7), README, STACK e a skill /feature-review-constitution
 
 ## 2026-12-14 14:37 — Rota padrão aceita /en ou nenhum prefixo
 Constituição (seção 7, itens 2 e 7) e STACK passaram a definir que a rota do idioma padrão pode ser usada com o prefixo /en ou sem prefixo, com o mesmo resultado (inglês, en). Removida a marcação [a confirmar] sobre o prefixo da rota padrão; a pendência da STACK passou a considerar essa equivalência no roteamento.
+
+## 2026-12-14 14:46 — /commit passa a mesclar na main após revisão aprovada
+A skill /commit ganhou o passo 10: depois da revisão com /feature-review-constitution, cada feature cujo veredito for "aprovada" (sem problemas de qualquer severidade, sem erros de compilação nem divergências com a constituição ou a especificação) é mesclada localmente na main, com commit de merge sem fast-forward. Não mescla com "aprovada com ressalvas" ou "reprovada", para em caso de conflito ou de alterações não commitadas na main, e não envia a main ao remoto nem apaga branches e worktrees sem pedido explícito. Constituição (seção 8, item 2) e AGENTS.md alinhados; a mesclagem manual por pull request continua permitida. A skill /feature-review-constitution continua proibida de integrar branches.
