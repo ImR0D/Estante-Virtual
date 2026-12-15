@@ -15,6 +15,18 @@ Mostrar ao desenvolvedor o andamento das tarefas descritas em [tasks/](../../tas
 
 - `/tasks` — todas as features.
 - `/tasks <feature>` — somente uma feature, informada pelo número (ex.: `06`), pelo nome do arquivo ou por parte do título (ex.: `shelf`, `comunidade`). Se a busca casar com mais de uma feature, listar as opções e pedir que o desenvolvedor escolha. Se não casar com nenhuma, informar e listar as features disponíveis.
+- `/tasks <categoria>` — todas as features, somente a categoria informada.
+- `/tasks <feature> <categoria>` — uma feature, somente a categoria informada (ex.: `/tasks 02 não implementadas`, `/tasks 03 implementadas`).
+
+**Categorias aceitas** (sem diferenciar maiúsculas, acentos nem singular/plural):
+
+| Categoria | Formas aceitas |
+|-----------|----------------|
+| Implementadas | `implementadas`, `implementada`, `implementado` |
+| Não implementadas | `não implementadas`, `nao implementadas`, `não implementada` |
+| Pendentes de detalhamento / especificação | `pendentes`, `pendente`, `detalhar`, `detalhamento` |
+
+A categoria e a feature podem vir em qualquer ordem. Se a categoria for omitida, o comportamento padrão é mantido: exibir as três categorias. Se o argumento de categoria não for reconhecido, informar e listar as categorias aceitas.
 
 ## Passos
 
@@ -29,7 +41,7 @@ Mostrar ao desenvolvedor o andamento das tarefas descritas em [tasks/](../../tas
 
 ## Relatório
 
-Em português. Primeiro um resumo de uma linha com os totais (implementadas, não implementadas, pendentes de detalhamento) e a porcentagem concluída. Depois, três seções nesta ordem, cada uma com uma tabela de **todas** as tarefas daquela categoria:
+Em português. Primeiro um resumo de uma linha com os totais (implementadas, não implementadas, pendentes de detalhamento) e a porcentagem concluída; o resumo traz sempre os totais das três categorias do escopo pedido (todas as features ou a feature escolhida), mesmo quando uma categoria é filtrada. Depois, as seções nesta ordem, cada uma com uma tabela de **todas** as tarefas daquela categoria (com filtro de categoria, somente a seção da categoria pedida):
 
 1. **Implementadas**
 2. **Não implementadas**
@@ -44,7 +56,7 @@ Colunas de todas as tabelas:
 - **Descrição de implementação:** o texto da tarefa, sem a caixa e sem a marca `[detalhar]`.
 - **Status:** `implementado` ou `não implementado`.
 
-Se uma seção estiver vazia, escrever "Nenhuma." em vez da tabela. Em `/tasks <feature>`, repetir o formato apenas com as tarefas daquela feature. Terminar com as divergências encontradas no passo 4, se houver.
+Se uma seção estiver vazia, escrever "Nenhuma." em vez da tabela. Em `/tasks <feature>`, repetir o formato apenas com as tarefas daquela feature. A divergência do passo 4 só é relatada quando diz respeito às tarefas exibidas. Terminar com as divergências encontradas no passo 4, se houver.
 
 ## Proibições
 
