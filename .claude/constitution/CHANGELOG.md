@@ -121,3 +121,9 @@ Constituição (seção 6, item 3) e README (questões em aberto): serão criada
 
 ## 2026-12-15 15:40 — /commit mescla também com veredito "aprovada com ressalvas"
 A skill /commit (passo 10, "Quando usar" e proibições), o AGENTS.md e a constituição (seção 8, item 2) passaram a permitir a mesclagem local na main quando a revisão der "aprovada" ou "aprovada com ressalvas", desde que não haja problema bloqueante, erro de compilação nem violação da constituição; as ressalvas são listadas no relatório. Veredito "reprovada", conflito, main desatualizada ou alterações não commitadas na main continuam impedindo a mesclagem.
+
+## 2026-12-15 16:00 — Especificação de tarefas por feature
+Criada a pasta `tasks` com um índice (README.md) e 15 arquivos de feature, cada um com afazeres em caixas `[   ]` (não implementado) e `[ X ]` (implementado). A situação foi verificada por leitura do código existente: fundação, i18n (infraestrutura), esqueleto do menu lateral, paleta de tema e testes básicos marcados como feitos; o restante pendente. Nenhum código foi gerado ou alterado.
+
+## 2026-12-15 16:30 — Skill /tasks e marca [detalhar]
+Criada a skill `/tasks` (pasta `skills/tasks`), que lista as tarefas de `tasks/` em tabelas (Feature, Descrição de implementação, Status), divididas em implementadas, não implementadas e pendentes de detalhamento/especificação, com opção de filtrar por uma feature. Introduzida a marca `**[detalhar]**` nas tarefas sem especificação suficiente (mock, contrato da API, autenticação, lint/formatação, gêneros, termos de uso, roteamento por idioma, regra de duplicidade, acessibilidade) e documentada na legenda de `tasks/README.md`. AGENTS.md e README.md listam a nova skill.

@@ -44,7 +44,7 @@ Formato de cada entrada:
 
 ## Skills
 
-As skills do projeto ficam em [skills/](skills/): [/commit](skills/commit/SKILL.md) (commits por contexto em worktrees `feature/...` e sync) e [/feature-review-constitution](skills/feature-review-constitution/SKILL.md) (revisão após o envio da feature). Elas só versionam, revisam e, quando a revisão aprova (com ou sem ressalvas), mesclam a feature na `main` (a skill /commit); **nunca geram nem corrigem código**.
+As skills do projeto ficam em [skills/](skills/): [/commit](skills/commit/SKILL.md) (commits por contexto em worktrees `feature/...` e sync) e [/feature-review-constitution](skills/feature-review-constitution/SKILL.md) (revisão após o envio da feature). Elas só versionam, revisam e, quando a revisão aprova (com ou sem ressalvas), mesclam a feature na `main` (a skill /commit); **nunca geram nem corrigem código**. A skill [/tasks](skills/tasks/SKILL.md) só lê e lista o andamento das tarefas em [tasks/](tasks/README.md).
 
 ## Onde trabalhar
 
