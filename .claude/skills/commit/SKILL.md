@@ -13,7 +13,7 @@ Criar o commit mais apropriado para o trabalho pendente, **separando por context
 
 ## Quando usar
 
-Somente quando o desenvolvedor chamar `/commit`. A chamada autoriza commit e sincronização (push) das branches de feature e, **somente quando a revisão aprovar sem ressalvas** (passo 10), a mesclagem local da feature na `main`; nada além disso.
+Somente quando o desenvolvedor chamar `/commit`. A chamada autoriza commit e sincronização (push) das branches de feature e, **somente quando a revisão aprovar, com ou sem ressalvas** (passo 10), a mesclagem local da feature na `main`; nada além disso.
 
 ## Passos
 
@@ -28,10 +28,10 @@ Somente quando o desenvolvedor chamar `/commit`. A chamada autoriza commit e sin
 7. **Sincronizar:** só depois da verificação do passo 5, enviar cada branch ao remoto. Proibido forçar envio (force push).
 8. **Relatar:** listar, por contexto, a branch, a worktree, o commit criado e o resultado do sync (e, após o passo 10, o resultado da mesclagem em cada branch).
 9. **Acionar revisão:** ao terminar o envio, chamar [/feature-review-constitution](../feature-review-constitution/SKILL.md) para cada branch enviada.
-10. **Mesclar na `main` (somente se aprovada):** para cada branch cujo veredito for **aprovada**, sem nenhum problema apontado (nem bloqueante, importante ou sugestão), sem erro ou aviso relevante de compilação e sem divergência com a constituição ou a especificação, mesclar a feature na `main`:
+10. **Mesclar na `main` (somente se aprovada):** para cada branch cujo veredito for **aprovada** ou **aprovada com ressalvas**, sem problema bloqueante, sem erro de compilação e sem violação da constituição, mesclar a feature na `main` (as ressalvas, como sugestões e problemas não bloqueantes, são relatadas ao desenvolvedor, mas não impedem a mesclagem):
     - Condições: a revisão cobriu a versão exata enviada; a `main` está atualizada com o remoto; o diretório da `main` não tem alterações não commitadas (se tiver, parar e relatar, sem descartar nada).
     - Mesclagem local com commit de merge (sem fast-forward), mensagem `Merge feature/<nome>`, na ordem em que as branches foram revisadas.
-    - Se houver conflito, **parar** e relatar; não resolver sozinho. Veredito "aprovada com ressalvas" ou "reprovada": **não mesclar**, e relatar o motivo.
+    - Se houver conflito, **parar** e relatar; não resolver sozinho. Veredito "reprovada": **não mesclar**, e relatar o motivo. Ao mesclar com ressalvas, listar as ressalvas no relatório final.
     - Não enviar a `main` ao remoto, não apagar branches nem worktrees: isso só ocorre com pedido explícito do desenvolvedor.
 
 ## Regras da mensagem de commit
@@ -46,7 +46,7 @@ Somente quando o desenvolvedor chamar `/commit`. A chamada autoriza commit e sin
 
 - Commitar arquivos que provavelmente contêm segredos (credenciais, variáveis de ambiente) ou arquivos gerados (dependências, saída de build).
 - Commitar direto na `main` (a `main` só recebe commits de merge, e apenas conforme o passo 10), forçar envio, reescrever histórico publicado, pular verificações do repositório.
-- Mesclar feature com veredito diferente de "aprovada", ou sem a revisão ter sido feita.
+- Mesclar feature com veredito "reprovada", ou sem a revisão ter sido feita.
 - Resolver conflitos ou erros alterando código.
 
 ## Registro

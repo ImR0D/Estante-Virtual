@@ -118,3 +118,6 @@ Constituição (seção 10) e README (RF39): as configurações passam a oferece
 
 ## 2026-12-15 15:05 — Pendências gerais adiadas
 Constituição (seção 6, item 3) e README (questões em aberto): serão criadas interfaces de abstração e contratos esperados da API real, sem definição por ora (ferramenta do mock a definir); a lista de gêneros será tratada na constituição do banco de dados; a importação de dados de API externa (ISBN) segue a definir.
+
+## 2026-12-15 15:40 — /commit mescla também com veredito "aprovada com ressalvas"
+A skill /commit (passo 10, "Quando usar" e proibições), o AGENTS.md e a constituição (seção 8, item 2) passaram a permitir a mesclagem local na main quando a revisão der "aprovada" ou "aprovada com ressalvas", desde que não haja problema bloqueante, erro de compilação nem violação da constituição; as ressalvas são listadas no relatório. Veredito "reprovada", conflito, main desatualizada ou alterações não commitadas na main continuam impedindo a mesclagem.
