@@ -2,7 +2,7 @@
 
 > Leitura obrigatória para agentes: antes de qualquer ação, leia o [AGENTS.md](AGENTS.md). **Nenhum código deve ser gerado.**
 
-> Documentos de governança: [Constituição](constitution/CONSTITUTION.md), [Stack](constitution/STACK.md) e [Changelog](constitution/CHANGELOG.md). Toda alteração de especificação deve ser registrada no changelog. Skills: [/commit](skills/commit/SKILL.md) e [/feature-review-constitution](skills/feature-review-constitution/SKILL.md).
+> Documentos de governança: [Constituição](constitution/CONSTITUTION.md), [Stack](constitution/STACK.md) e [Changelog](constitution/CHANGELOG.md). Toda alteração de especificação deve ser registrada no changelog. Skills: [/commit](skills/commit/SKILL.md), [/feature-review-constitution](skills/feature-review-constitution/SKILL.md) e [/tasks](skills/tasks/SKILL.md) (andamento das [tarefas](tasks/README.md)).
 
 ## 1. Visão geral
 
