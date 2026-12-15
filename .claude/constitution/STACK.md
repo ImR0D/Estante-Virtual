@@ -42,5 +42,7 @@ Observação: as versões de Node e npm foram informadas pelo desenvolvedor e de
 
 - Definir como o roteamento direcionará cada prefixo de idioma (/pt, /es e a rota padrão en) ao servidor do build correspondente,, considerando que a rota padrão aceita /en ou nenhum prefixo (constituição, seção 7, item 7).
 - Biblioteca de componentes/estilos (Angular Material, outra ou CSS próprio).
+- Autenticação, envio de e-mail (confirmação de remoção) e como o mock simula dados públicos compartilhados entre contas no MVP (constituição, seção 6, item 5).
 - Ferramenta de lint, formatação e hook de pré-commit.
 - Versão do PostgreSQL e estratégia de migrações.
+- Tabela de preferências do usuário (tema e acessibilidade), a ser criada na Fase 2; no MVP, simulada pelo mock de API.
