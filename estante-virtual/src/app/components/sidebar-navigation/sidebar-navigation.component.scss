@@ -1,4 +1,12 @@
-@use "../../../breakpoints" as b;
+// @use "../../../breakpoints" as b;
 
-@include b.respond-to(sm) {
+// @include b.respond-to(sm) {
+
+// }
+
+.sidebar {
+  .logo {
+  }
+  .sidebar-navigation {
+  }
 }
