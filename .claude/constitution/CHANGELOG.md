@@ -127,3 +127,6 @@ Criada a pasta `tasks` com um índice (README.md) e 15 arquivos de feature, cada
 
 ## 2026-12-15 16:30 — Skill /tasks e marca [detalhar]
 Criada a skill `/tasks` (pasta `skills/tasks`), que lista as tarefas de `tasks/` em tabelas (Feature, Descrição de implementação, Status), divididas em implementadas, não implementadas e pendentes de detalhamento/especificação, com opção de filtrar por uma feature. Introduzida a marca `**[detalhar]**` nas tarefas sem especificação suficiente (mock, contrato da API, autenticação, lint/formatação, gêneros, termos de uso, roteamento por idioma, regra de duplicidade, acessibilidade) e documentada na legenda de `tasks/README.md`. AGENTS.md e README.md listam a nova skill.
+
+## 2026-12-15 17:00 — /tasks aceita filtro por categoria
+A skill `/tasks` passou a aceitar uma categoria (implementadas, não implementadas ou pendentes de detalhamento), sozinha ou combinada com a feature (ex.: `/tasks 02 não implementadas`). Sem categoria, o comportamento anterior é mantido e as três categorias são exibidas.
