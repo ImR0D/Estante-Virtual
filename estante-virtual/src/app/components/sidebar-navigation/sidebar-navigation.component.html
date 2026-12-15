@@ -1,4 +1,79 @@
 <section class="sidebar">
-  <div class="logo"></div>
-  <nav class="sidebar-navigation"></nav>
+  <div class="sidebar-content">
+    <div class="sidebar-logo">
+      <figure>
+        <img
+          src="/logo.png"
+          i18n="sidebar_logo"
+          i18n-alt="sidebar_logo--alt"
+          aria-hidden="true"
+        />
+      </figure>
+    </div>
+    <nav class="sidebar-navigation">
+      <dl class="sidebar-navigation_content menu-item-icon">
+        <dt i18n="sidebar_navigation_content_reading">Reading</dt>
+        <dd>
+          <mat-icon
+            i18n-aria-label="sidebar_navigation_content_reading--aria-label"
+            i18n-alt="sidebar_navigation_content_reading--alt"
+            aria-hidden="true"
+            fontIcon="auto_stories"
+          />
+        </dd>
+      </dl>
+      <dl class="sidebar-navigation_content menu-item-icon">
+        <dt i18n="sidebar_navigation_content_favorites">Favorites</dt>
+        <dd>
+          <mat-icon
+            i18n-aria-label="sidebar_navigation_content_favorites--aria-label"
+            i18n-alt="sidebar_navigation_content_favorites--alt"
+            aria-hidden="true"
+            fontIcon="bookmark_star"
+          />
+        </dd>
+      </dl>
+
+      <hr class="divisor" />
+
+      <dl class="sidebar-navigation_content menu-item-icon">
+        <dt i18n="sidebar_navigation_content_shelf">Shelf</dt>
+        <dd>
+          <mat-icon
+            i18n-aria-label="sidebar_navigation_content_shelf--aria-label"
+            i18n-alt="sidebar_navigation_content_shelf--alt"
+            aria-hidden="true"
+            fontIcon="library_books"
+          />
+        </dd>
+      </dl>
+      <dl class="sidebar-navigation_content menu-item-icon">
+        <dt i18n="sidebar_navigation_content_settings">Community</dt>
+        <dd>
+          <mat-icon
+            i18n-aria-label="sidebar_navigation_content_settings--aria-label"
+            i18n-alt="sidebar_navigation_content_settings--alt"
+            aria-hidden="true"
+            fontIcon="settings"
+          />
+        </dd>
+      </dl>
+    </nav>
+
+    <section class="sidebar-footer">
+      <div class="sidebar-footer_content">
+        <dl class="sidebar-footer_content--more-options menu-item-icon">
+          <dt i18n="sidebar_footer_more-options">More options</dt>
+          <dd>
+            <mat-icon
+              i18n-aria-label="sidebar_footer_more-options--aria-label"
+              i18n-alt="sidebar_footer_more-options--alt"
+              aria-hidden="true"
+              fontIcon="menu"
+            />
+          </dd>
+        </dl>
+      </div>
+    </section>
+  </div>
 </section>
