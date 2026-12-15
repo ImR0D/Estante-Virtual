@@ -60,7 +60,7 @@ O projeto é tratado como peça de portfólio. Toda decisão deve responder: *"i
 ## 8. Fluxo de versionamento
 
 1. **Conventional Commits** em todas as mensagens (feat, fix, docs, refactor, chore etc.).
-2. Uma **branch por funcionalidade**, nomeada `feature/` + nome em inglês com palavras separadas por hífen (ex.: `feature/book-form`), trabalhada em uma **worktree** própria e integrada à `main` pela skill /commit, por mesclagem local, somente quando a revisão da /feature-review-constitution a aprovar sem ressalvas (sem erros nem divergências). Integração manual por pull request continua permitida.
+2. Uma **branch por funcionalidade**, nomeada `feature/` + nome em inglês com palavras separadas por hífen (ex.: `feature/book-form`), trabalhada em uma **worktree** própria e integrada à `main` pela skill /commit, por mesclagem local, somente quando a revisão da /feature-review-constitution a aprovar, com ou sem ressalvas (sem problema bloqueante, erro de compilação nem violação da constituição). Integração manual por pull request continua permitida.
 3. Commits separados por contexto, criados e sincronizados pela skill [/commit](../skills/commit/SKILL.md), e revisados pela skill [/feature-review-constitution](../skills/feature-review-constitution/SKILL.md) após o envio.
 4. A `main` deve estar sempre em estado funcional.
 5. Commits pequenos e com um único propósito.
