@@ -140,3 +140,6 @@ Na skill /commit e na constituição (seção 8), alterações em skills, CHANGE
 ## 2026-12-31 10:07 — /tasks agrupa o relatório por feature
 A skill /tasks troca as tabelas por categoria por um bloco por feature, com ícones de status: ✅ implementada, ⬜ não implementada e ⚠️ pendente de definição.
 
+## 2026-12-31 10:16 — /commit confere tarefas e /tasks aceita várias features
+A /commit passa a conferir as tarefas, marcar as atendidas e registrar extras em `tasks/00-out-of-scope.md`. A /tasks exibe o bloco `00 - Fora de Escopo (Extras)` apenas na chamada global e aceita várias features separadas por vírgula, na ordem digitada. Atualizados a constituição (seção 8), AGENTS.md e tasks/README.md.
+

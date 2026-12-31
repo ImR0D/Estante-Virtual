@@ -61,7 +61,7 @@ O projeto é tratado como peça de portfólio. Toda decisão deve responder: *"i
 
 1. **Conventional Commits** em todas as mensagens: tipo em inglês (feat, fix, docs, refactor, style, chore, build, ci, test etc.) e texto em português (pt-BR), com resumo breve na primeira linha e detalhamento em lista no corpo.
 2. Todo o trabalho é commitado na branch `dev`, sem branches por funcionalidade nem worktrees.
-3. Os commits são criados e sincronizados pela skill [/commit](../skills/commit/SKILL.md), que só é bloqueada por erro de compilação ou de debug. A revisão de código está **obsoleta** até ser redefinida.
+3. Os commits são criados e sincronizados pela skill [/commit](../skills/commit/SKILL.md), que só é bloqueada por erro de compilação ou de debug. A revisão de código está **obsoleta** até ser redefinida. A cada commit com código, a skill confere as [tarefas](../tasks/README.md), marca as atendidas e registra os itens fora de escopo, sem bloquear o commit.
 4. A `main` deve estar sempre em estado funcional; a skill /commit não mescla nela.
 5. Cada chamada da /commit gera um commit com o código pendente e, se houver alterações em skills, CHANGELOG, constituição ou documentação, um commit isolado para elas, na mesma branch.
 

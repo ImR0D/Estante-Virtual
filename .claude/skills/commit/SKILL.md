@@ -23,11 +23,23 @@ Somente quando o desenvolvedor chamar `/commit`. A chamada autoriza o commit e a
 2. **Verificar a aplicação:** compilar o projeto e conferir se há erro de compilação ou de debug. Se houver, **não commitar nem fazer pull**: relatar o erro, com arquivo e local, e encerrar.
 3. **Usar a branch `dev`:** se não estiver nela, mudar para `dev` levando as alterações pendentes. Se `dev` não existir, criá-la a partir da `main` e publicá-la no remoto.
 4. **Sincronizar antes do commit:** fazer fetch, pull e push da `dev` (o push envia commits locais ainda pendentes), preservando as alterações não commitadas.
-5. **Commitar:** adicionar as alterações e commitar com a mensagem conforme as regras abaixo, separando a documentação conforme a seção "Separação de contexto".
-6. **Sincronizar depois do commit:** fazer fetch e pull da `dev`; se o pull trouxer novidades, compilar novamente; então fazer o push. Se a compilação falhar, não enviar e relatar (o commit fica apenas local).
-7. **Relatar:** mostrar a mensagem usada e o identificador de cada commit, e o resultado da sincronização.
+5. **Conferir as tarefas:** comparar o código pendente com as tarefas de [tasks/](../../tasks/README.md), conforme a seção "Verificação das tarefas".
+6. **Commitar:** adicionar as alterações e commitar com a mensagem conforme as regras abaixo, separando a documentação conforme a seção "Separação de contexto".
+7. **Sincronizar depois do commit:** fazer fetch e pull da `dev`; se o pull trouxer novidades, compilar novamente; então fazer o push. Se a compilação falhar, não enviar e relatar (o commit fica apenas local).
+8. **Relatar:** mostrar a mensagem usada e o identificador de cada commit, o resultado da sincronização e o das tarefas (atendidas, parciais e fora de escopo).
 
 Se houver conflito em qualquer passo, **parar** e relatar; não resolver sozinho nem forçar.
+
+## Verificação das tarefas
+
+Feita em todo `/commit` que tenha código pendente:
+
+1. Para cada alteração, verificar se existe uma tarefa correspondente nos arquivos `NN-*.md` de [tasks/](../../tasks/README.md).
+2. **Tarefa atendida por completo:** marcar `[ X ]`, somente após conferir no código, e atualizar a situação da feature no arquivo e no índice.
+3. **Tarefa atendida em parte:** não marcar; citar no relatório o que falta.
+4. **Item sem tarefa correspondente (fora de escopo):** registrar em `tasks/00-out-of-scope.md`, sob o título `00 - Fora de Escopo (Extras)`, uma linha `[ X ]` por item, sem repetir os já registrados. Criar o arquivo apenas quando houver o primeiro item. Ajustes internos de uma tarefa (formatação, pequenas refatorações) não contam.
+
+Essas atualizações entram no commit de documentação. A verificação não bloqueia o commit.
 
 ## Separação de contexto
 

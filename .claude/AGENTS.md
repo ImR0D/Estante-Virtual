@@ -44,7 +44,7 @@ Formato de cada entrada:
 
 ## Skills
 
-As skills do projeto ficam em [skills/](skills/): [/commit](skills/commit/SKILL.md) (commit automático e sincronização na branch `dev`) e [/tasks](skills/tasks/SKILL.md) (só lê e lista o andamento das tarefas em [tasks/](tasks/README.md)). A [/feature-review-constitution](skills/feature-review-constitution/SKILL.md) está **obsoleta**. Nenhuma delas **gera nem corrige código**.
+As skills do projeto ficam em [skills/](skills/): [/commit](skills/commit/SKILL.md) (commit automático e sincronização na branch `dev`, com conferência das tarefas) e [/tasks](skills/tasks/SKILL.md) (só lê e lista o andamento das tarefas em [tasks/](tasks/README.md)). A [/feature-review-constitution](skills/feature-review-constitution/SKILL.md) está **obsoleta**. Nenhuma delas **gera nem corrige código**.
 
 ## Onde trabalhar
 

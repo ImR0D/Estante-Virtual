@@ -9,7 +9,9 @@
 
 - `**[detalhar]**` — tarefa ainda sem especificação suficiente (decisão ou detalhe em aberto). Aparece na seção "pendente detalhamento / especificação" da skill [/tasks](../skills/tasks/SKILL.md). Ao detalhar a tarefa, remover a marca.
 
-Para listar o andamento, use `/tasks` (todas as features) ou `/tasks <feature>`.
+Para listar o andamento, use `/tasks` (todas as features) ou `/tasks <feature>, <feature>` (na ordem digitada).
+
+A skill [/commit](../skills/commit/SKILL.md) marca as tarefas atendidas e registra o que for feito fora delas em `00-out-of-scope.md` (criado só quando houver itens).
 
 Todas as features são desenvolvidas na branch `dev` (constituição, seção 8). Os requisitos citados (RFxx, RNxx) estão no [README](../README.md).
 
