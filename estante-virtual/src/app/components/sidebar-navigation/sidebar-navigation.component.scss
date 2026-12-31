@@ -1,12 +1,153 @@
-// @use "../../../breakpoints" as b;
-
-// @include b.respond-to(sm) {
-
-// }
+@use "../../../breakpoints" as b;
 
 .sidebar {
-  .logo {
+  transition: cubic-bezier(0.03, 0.75, 1, 0.31) 0.16s;
+  .sidebar-content {
+    gap: 0.1em;
+    border-radius: 1rem;
+    padding: 1.25em 0.75em;
+    background-color: var(--mat-sys-secondary);
+    color: var(--mat-sys-on-secondary);
+
+    .sidebar-logo {
+      figure {
+        margin: 0;
+        padding: 0;
+        user-select: none;
+        pointer-events: none;
+      }
+    }
+
+    .sidebar-footer {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5em;
+
+      &_content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5em;
+      }
+    }
   }
-  .sidebar-navigation {
+
+  .menu-item-icon {
+    display: flex;
+    flex-direction: column-reverse;
+    text-align: center;
+    width: 100%;
+    max-width: 5rem;
+    font-weight: 500;
+    font-size: 0.85rem;
+    padding: 0.35rem;
+    border-radius: 1rem;
+    cursor: pointer;
+  }
+
+  .menu-item-icon:hover {
+    background-color: var(--mat-sys-surface-variant);
+    color: var(--mat-sys-on-surface-variant);
+  }
+
+  hr.divisor {
+    position: relative;
+    width: 100%;
+    border-radius: 1rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border: 3px solid var(--mat-sys-surface-bright);
+  }
+}
+
+// Telas extra pequenas até menor pequenas
+@include b.respond-between(xs, lsm) {
+  .sidebar-content {
+    min-width: 18em;
+  }
+  .menu-item-icon {
+    padding: 0.5em !important;
+    dt {
+      display: none;
+    }
+  }
+
+  hr.divisor {
+    display: none;
+  }
+}
+
+// Telas extra pequenas até média
+@include b.respond-between(xs, md, true) {
+  .sidebar {
+    width: 100vw;
+    min-width: 16em;
+    min-height: 4.375em;
+    padding-top: 0.75em;
+    padding-left: 1em;
+    padding-bottom: 0.75em;
+    padding-right: 1em;
+    position: fixed;
+    bottom: 0;
+
+    .sidebar-content {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+
+      .sidebar-logo {
+        figure {
+          img {
+            display: none;
+          }
+        }
+      }
+
+      .sidebar-navigation {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        column-gap: 1em;
+      }
+    }
+  }
+
+  hr.divisor {
+    height: 100%;
+  }
+}
+
+// Telas medias até grande
+@include b.respond-to(md) {
+  .sidebar {
+    height: 100%;
+    min-height: 500px;
+    padding-top: 1.25em;
+    padding-bottom: 2.75em;
+    padding-left: 0.75em;
+    padding-right: 0.75em;
+
+    .sidebar-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      height: 100%;
+      width: 100%;
+
+      .sidebar-logo {
+        figure {
+          img {
+            width: 64px;
+            height: 64px;
+          }
+        }
+      }
+
+      .sidebar-navigation {
+      }
+    }
   }
 }
