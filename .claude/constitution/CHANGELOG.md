@@ -137,3 +137,6 @@ A skill /commit deixa de criar branches por contexto, worktrees e mesclagens na 
 ## 2026-12-31 09:55 — /commit isola a documentação em commit próprio
 Na skill /commit e na constituição (seção 8), alterações em skills, CHANGELOG, constituição e documentação passam a ir em um commit `docs` separado do código, na mesma branch `dev`.
 
+## 2026-12-31 10:07 — /tasks agrupa o relatório por feature
+A skill /tasks troca as tabelas por categoria por um bloco por feature, com ícones de status: ✅ implementada, ⬜ não implementada e ⚠️ pendente de definição.
+

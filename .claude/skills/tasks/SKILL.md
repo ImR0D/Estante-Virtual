@@ -1,6 +1,6 @@
 ---
 name: tasks
-description: Lista as tarefas das features do projeto (pasta .claude/tasks), divididas em implementadas, não implementadas e pendentes de detalhamento/especificação, em tabelas. Aceita o nome ou número de uma feature para listar só ela. Use quando o desenvolvedor chamar /tasks.
+description: Lista as tarefas das features do projeto (pasta .claude/tasks), agrupadas por feature, com ícones para implementadas, não implementadas e pendentes de detalhamento/especificação. Aceita o nome ou número de uma feature para listar só ela. Use quando o desenvolvedor chamar /tasks.
 ---
 
 # /tasks
@@ -41,22 +41,27 @@ A categoria e a feature podem vir em qualquer ordem. Se a categoria for omitida,
 
 ## Relatório
 
-Em português. Primeiro um resumo de uma linha com os totais (implementadas, não implementadas, pendentes de detalhamento) e a porcentagem concluída; o resumo traz sempre os totais das três categorias do escopo pedido (todas as features ou a feature escolhida), mesmo quando uma categoria é filtrada. Depois, as seções nesta ordem, cada uma com uma tabela de **todas** as tarefas daquela categoria (com filtro de categoria, somente a seção da categoria pedida):
+Em português. Primeiro um resumo de uma linha com os totais (implementadas, não implementadas, pendentes de detalhamento) e a porcentagem concluída; o resumo traz sempre os totais das três categorias do escopo pedido (todas as features ou a feature escolhida), mesmo quando uma categoria é filtrada. Em seguida, a legenda dos ícones.
 
-1. **Implementadas**
-2. **Não implementadas**
-3. **Pendente detalhamento / especificação**
+Depois, **um bloco por feature**, na ordem numérica, sem tabelas. Cada bloco tem um título no formato `NN - Nome da feature` e, abaixo, uma lista com **todas** as tarefas da feature, uma por linha, começando pelo ícone de status e seguida da descrição detalhada do que é para ser feito (o texto da tarefa, sem a caixa e sem a marca `[detalhar]`).
 
-Colunas de todas as tabelas:
+| Ícone | Significado |
+|-------|-------------|
+| ✅ | Implementada |
+| ⬜ | Não implementada |
+| ⚠️ | Não definida ou com pendência de detalhamento / especificação |
 
-| Feature | Descrição de implementação | Status |
-|---------|----------------------------|--------|
+Exemplo:
 
-- **Feature:** número e nome (ex.: `06 — Estante e livros`).
-- **Descrição de implementação:** o texto da tarefa, sem a caixa e sem a marca `[detalhar]`.
-- **Status:** `implementado` ou `não implementado`.
+```markdown
+### 01 - Fundação do projeto
 
-Se uma seção estiver vazia, escrever "Nenhuma." em vez da tabela. Em `/tasks <feature>`, repetir o formato apenas com as tarefas daquela feature. A divergência do passo 4 só é relatada quando diz respeito às tarefas exibidas. Terminar com as divergências encontradas no passo 4, se houver.
+- ✅ Instalar o Angular Material e o CDK.
+- ⬜ Exibir o logo no topo do menu lateral, como link para a Estante.
+- ⚠️ Definir o fluxo de autenticação simulado.
+```
+
+As tarefas seguem a ordem do arquivo da feature, sem reagrupar por status. Com filtro de categoria, mostrar somente as tarefas dela e omitir as features sem nenhuma; se nenhuma feature tiver, escrever "Nenhuma.". A divergência do passo 4 só é relatada quando diz respeito às tarefas exibidas. Terminar com as divergências encontradas no passo 4, se houver.
 
 ## Proibições
 
