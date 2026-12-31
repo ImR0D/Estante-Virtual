@@ -143,3 +143,6 @@ A skill /tasks troca as tabelas por categoria por um bloco por feature, com íco
 ## 2026-12-31 10:16 — /commit confere tarefas e /tasks aceita várias features
 A /commit passa a conferir as tarefas, marcar as atendidas e registrar extras em `tasks/00-out-of-scope.md`. A /tasks exibe o bloco `00 - Fora de Escopo (Extras)` apenas na chamada global e aceita várias features separadas por vírgula, na ordem digitada. Atualizados a constituição (seção 8), AGENTS.md e tasks/README.md.
 
+## 2026-12-31 10:30 — /feature-review-constitution vira /mentor
+A skill obsoleta de revisão foi renomeada e reescrita como /mentor: guia opcional sobre o código do desenvolvedor, com foco em organização e desempenho, que informa as tarefas atendidas sem marcá-las. Registrada a exceção EX02 (sugestões em linguagem natural, sem código). Atualizados a constituição (seções 3, 8 e 12), AGENTS.md e README.md.
+

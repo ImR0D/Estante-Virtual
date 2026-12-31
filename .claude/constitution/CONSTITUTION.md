@@ -12,7 +12,7 @@ O projeto é tratado como peça de portfólio. Toda decisão deve responder: *"i
 
 ## 3. Papel da IA
 
-1. Agentes de IA **não geram, completam, sugerem nem corrigem código**.
+1. Agentes de IA **não geram, completam, sugerem nem corrigem código**, salvo a exceção EX02 (seção 12).
 2. Agentes atuam somente sobre especificações: escrever, revisar, questionar e apontar lacunas.
 3. Agentes só criam ou editam arquivos dentro de `.claude/`.
 4. Todo agente deve ler o [AGENTS.md](../AGENTS.md) e esta constituição antes de agir.
@@ -61,7 +61,7 @@ O projeto é tratado como peça de portfólio. Toda decisão deve responder: *"i
 
 1. **Conventional Commits** em todas as mensagens: tipo em inglês (feat, fix, docs, refactor, style, chore, build, ci, test etc.) e texto em português (pt-BR), com resumo breve na primeira linha e detalhamento em lista no corpo.
 2. Todo o trabalho é commitado na branch `dev`, sem branches por funcionalidade nem worktrees.
-3. Os commits são criados e sincronizados pela skill [/commit](../skills/commit/SKILL.md), que só é bloqueada por erro de compilação ou de debug. A revisão de código está **obsoleta** até ser redefinida. A cada commit com código, a skill confere as [tarefas](../tasks/README.md), marca as atendidas e registra os itens fora de escopo, sem bloquear o commit.
+3. Os commits são criados e sincronizados pela skill [/commit](../skills/commit/SKILL.md), que só é bloqueada por erro de compilação ou de debug. A antiga revisão de código deu lugar à skill [/mentor](../skills/mentor/SKILL.md), opcional e sem relação com o commit. A cada commit com código, a skill confere as [tarefas](../tasks/README.md), marca as atendidas e registra os itens fora de escopo, sem bloquear o commit.
 4. A `main` deve estar sempre em estado funcional; a skill /commit não mescla nela.
 5. Cada chamada da /commit gera um commit com o código pendente e, se houver alterações em skills, CHANGELOG, constituição ou documentação, um commit isolado para elas, na mesma branch.
 
@@ -94,6 +94,7 @@ O projeto é tratado como peça de portfólio. Toda decisão deve responder: *"i
 Exceções às regras desta constituição só valem se registradas aqui, com escopo definido, e também no [CHANGELOG.md](CHANGELOG.md).
 
 - **EX01 — Template padrão do Angular (2026-12-14):** o projeto gerado pelo Angular CLI, versionado em `feature/angular-app-setup` como primeiro commit real da aplicação, fica isento das regras de i18n (texto fixo na página de boas-vindas, idioma e título do `index.html`) e das sugestões de limpeza do scaffold (README genérico, arquivos de editor). A exceção vale **somente** para esse commit; os módulos serão definidos em sequência e substituirão o template, e a partir deles todas as regras voltam a valer integralmente. Revisões não devem apontar o template como violação.
+- **EX02 — Sugestões de melhoria pela /mentor (2026-12-31):** somente dentro da skill [/mentor](../skills/mentor/SKILL.md), o agente pode sugerir melhorias no código do desenvolvedor, com foco em organização e desempenho, em linguagem natural. Continua proibido escrever, completar, corrigir ou exemplificar código.
 
 ## 13. Domínio: tipos de livro, escrita e comunidade
 
