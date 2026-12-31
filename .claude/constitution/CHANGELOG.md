@@ -130,3 +130,10 @@ Criada a skill `/tasks` (pasta `skills/tasks`), que lista as tarefas de `tasks/`
 
 ## 2026-12-15 17:00 — /tasks aceita filtro por categoria
 A skill `/tasks` passou a aceitar uma categoria (implementadas, não implementadas ou pendentes de detalhamento), sozinha ou combinada com a feature (ex.: `/tasks 02 não implementadas`). Sem categoria, o comportamento anterior é mantido e as três categorias são exibidas.
+
+## 2026-12-31 09:35 — /commit passa a commitar apenas na branch dev
+A skill /commit deixa de criar branches por contexto, worktrees e mesclagens na main: faz um único commit na branch `dev`, com fetch, pull e push antes e depois. A mensagem usa tipo em inglês e texto em pt-BR, com detalhamento em lista. O único bloqueio é erro de compilação ou de debug. A /feature-review-constitution fica obsoleta. Atualizados a constituição (seções 4, 7 e 8), AGENTS.md, README.md e as tarefas.
+
+## 2026-12-31 09:55 — /commit isola a documentação em commit próprio
+Na skill /commit e na constituição (seção 8), alterações em skills, CHANGELOG, constituição e documentação passam a ir em um commit `docs` separado do código, na mesma branch `dev`.
+

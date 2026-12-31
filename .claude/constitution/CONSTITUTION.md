@@ -23,7 +23,7 @@ O projeto é tratado como peça de portfólio. Toda decisão deve responder: *"i
 1. **Tipagem estrita:** proibido o tipo `any` ou equivalente que desligue a checagem de tipos; modo estrito sempre ativo, no frontend e no backend.
 2. **Clean Code:** nomes claros e reveladores, funções e classes pequenas, sem duplicação, sem código morto, comentários só para explicar o *porquê*.
 3. **SOLID:** responsabilidade única, dependência de abstrações e baixo acoplamento.
-4. **Padronização automática:** lint e formatação obrigatórios; código que não passa nas verificações não é commitado. Enquanto a [STACK](STACK.md) não definir a ferramenta, a verificação não bloqueia e as alterações passam; definida a ferramenta, o código deve seguir a formatação dela, e o desvio é apontado como violação na revisão.
+4. **Padronização automática:** lint e formatação recomendados. Enquanto a [STACK](STACK.md) não definir a ferramenta, nada é verificado; definida a ferramenta, o código deve seguir a formatação dela. O desvio não bloqueia o commit (seção 8).
 
 ## 5. Testes
 
@@ -46,7 +46,7 @@ O projeto é tratado como peça de portfólio. Toda decisão deve responder: *"i
    O i18n vale **somente para a aplicação**: o conteúdo escrito pelos usuários (título, texto, descrição e demais dados dos livros publicados ou em rascunho) não é traduzido e é exibido no idioma em que foi escrito.
 3. Qualquer texto novo na interface só é considerado pronto quando existir em en, pt e es.
 4. Datas, números e formatos respeitam o idioma ativo.
-5. **Todo código deve ser escrito em inglês, sem misturar português e inglês:** identificadores (variáveis, funções, classes, arquivos, pastas, rotas), comentários, mensagens de commit e nomes de branches. Termos de domínio também são em inglês (ex.: livro = book, estante = shelf). O português fica restrito à documentação/especificações e aos recursos de tradução da interface.
+5. **Todo código deve ser escrito em inglês, sem misturar português e inglês:** identificadores (variáveis, funções, classes, arquivos, pastas, rotas), comentários e nomes de branches. Termos de domínio também são em inglês (ex.: livro = book, estante = shelf). O português fica restrito à documentação/especificações, aos recursos de tradução da interface e ao texto das mensagens de commit (seção 8).
 6. Documentação e especificações: em português.
 7. **Seletor de idioma e rotas por idioma:**
    1. O idioma é escolhido pelo usuário por uma ação na barra de configurações do menu da aplicação, que oferece as opções en, pt e es, cada uma identificada pelo próprio nome no seu idioma (ex.: English (US), Português (Brasil), Español). A barra é operável por teclado.
@@ -59,11 +59,11 @@ O projeto é tratado como peça de portfólio. Toda decisão deve responder: *"i
 
 ## 8. Fluxo de versionamento
 
-1. **Conventional Commits** em todas as mensagens (feat, fix, docs, refactor, chore etc.).
-2. Uma **branch por funcionalidade**, nomeada `feature/` + nome em inglês com palavras separadas por hífen (ex.: `feature/book-form`), trabalhada em uma **worktree** própria e integrada à `main` pela skill /commit, por mesclagem local, somente quando a revisão da /feature-review-constitution a aprovar, com ou sem ressalvas (sem problema bloqueante, erro de compilação nem violação da constituição). Integração manual por pull request continua permitida.
-3. Commits separados por contexto, criados e sincronizados pela skill [/commit](../skills/commit/SKILL.md), e revisados pela skill [/feature-review-constitution](../skills/feature-review-constitution/SKILL.md) após o envio.
-4. A `main` deve estar sempre em estado funcional.
-5. Commits pequenos e com um único propósito.
+1. **Conventional Commits** em todas as mensagens: tipo em inglês (feat, fix, docs, refactor, style, chore, build, ci, test etc.) e texto em português (pt-BR), com resumo breve na primeira linha e detalhamento em lista no corpo.
+2. Todo o trabalho é commitado na branch `dev`, sem branches por funcionalidade nem worktrees.
+3. Os commits são criados e sincronizados pela skill [/commit](../skills/commit/SKILL.md), que só é bloqueada por erro de compilação ou de debug. A revisão de código está **obsoleta** até ser redefinida.
+4. A `main` deve estar sempre em estado funcional; a skill /commit não mescla nela.
+5. Cada chamada da /commit gera um commit com o código pendente e, se houver alterações em skills, CHANGELOG, constituição ou documentação, um commit isolado para elas, na mesma branch.
 
 ## 9. Governança da documentação
 

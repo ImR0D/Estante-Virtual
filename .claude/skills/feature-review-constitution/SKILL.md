@@ -1,9 +1,11 @@
 ---
 name: feature-review-constitution
-description: Revisão completa de uma feature já commitada e enviada ao repositório, verificando conformidade com a constituição, erros e problemas de compilação. Chamada automaticamente ao fim do /commit ou manualmente com /feature-review-constitution.
+description: OBSOLETA. Antiga revisão de feature; não usar até ser redefinida.
 ---
 
 # /feature-review-constitution
+
+> **Obsoleta.** Não é mais chamada pela [/commit](../commit/SKILL.md) e não deve ser usada até o desenvolvedor redefini-la. O conteúdo abaixo é mantido apenas como referência.
 
 Skill do projeto estante-virtual. Subordinada à [constituição](../../constitution/CONSTITUTION.md) e ao [AGENTS.md](../../AGENTS.md).
 

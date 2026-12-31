@@ -1,6 +1,6 @@
 ---
 name: commit
-description: Cria commits adequados separados por contexto, cada um em uma worktree/branch feature/<nome-da-funcionalidade>, e sincroniza com o repositório remoto após verificar se a branch está atualizada. Use quando o desenvolvedor chamar /commit.
+description: Commit automático na branch dev, com mensagem sugerida no padrão Conventional Commits (tipo em inglês, texto em pt-BR) e sincronização com o repositório remoto. Só é bloqueado se a aplicação não compilar ou tiver erro de debug. Use quando o desenvolvedor chamar /commit.
 ---
 
 # /commit
@@ -9,44 +9,67 @@ Skill do projeto estante-virtual. Subordinada à [constituição](../../constitu
 
 ## Objetivo
 
-Criar o commit mais apropriado para o trabalho pendente, **separando por contexto**: cada commit contém somente arquivos e trechos relacionados entre si. Esta skill **apenas versiona** o código escrito pelo desenvolvedor; nunca cria, altera nem corrige código.
+Fazer o commit automático de todo o trabalho pendente na branch `dev`, escrevendo a mensagem do commit. Esta skill **apenas versiona** o código escrito pelo desenvolvedor; nunca cria, altera nem corrige código.
+
+Não há mais branches por contexto, worktrees, revisão de código nem mesclagem na `main`.
 
 ## Quando usar
 
-Somente quando o desenvolvedor chamar `/commit`. A chamada autoriza commit e sincronização (push) das branches de feature e, **somente quando a revisão aprovar, com ou sem ressalvas** (passo 10), a mesclagem local da feature na `main`; nada além disso.
+Somente quando o desenvolvedor chamar `/commit`. A chamada autoriza o commit e a sincronização (fetch, pull e push) da branch `dev`; nada além disso.
 
 ## Passos
 
 1. **Ler o estado:** identificar tudo o que está modificado, novo ou removido. Se não houver alterações, informar e encerrar.
-2. **Agrupar por contexto:** dividir as alterações em grupos coerentes (uma funcionalidade, uma correção, uma documentação, uma configuração). Arquivos sem relação não entram no mesmo commit. Se um mesmo arquivo mistura contextos, separar por trechos.
-3. **Nomear a funcionalidade:** dar a cada grupo um nome curto, em inglês, minúsculo, com palavras separadas por hífen. A branch é `feature/` + nome (exemplo: `feature/book-form`).
-4. **Isolar em worktree:** cada contexto é commitado em sua própria worktree, vinculada à sua própria branch de feature. Se a branch ou a worktree já existir para aquele contexto, reutilizá-la. Nunca commitar direto na `main`.
-5. **Verificar se está atualizado (antes de qualquer sync):** consultar o remoto e comparar a branch correspondente com sua versão remota e com a `main`.
-   - Se estiver atrasada, trazer as atualizações antes de seguir.
-   - Se houver conflito, **parar** e relatar ao desenvolvedor; não resolver sozinho nem forçar.
-6. **Commitar:** adicionar somente os arquivos/trechos do contexto e criar o commit conforme as regras abaixo. Repetir para cada contexto.
-7. **Sincronizar:** só depois da verificação do passo 5, enviar cada branch ao remoto. Proibido forçar envio (force push).
-8. **Relatar:** listar, por contexto, a branch, a worktree, o commit criado e o resultado do sync (e, após o passo 10, o resultado da mesclagem em cada branch).
-9. **Acionar revisão:** ao terminar o envio, chamar [/feature-review-constitution](../feature-review-constitution/SKILL.md) para cada branch enviada.
-10. **Mesclar na `main` (somente se aprovada):** para cada branch cujo veredito for **aprovada** ou **aprovada com ressalvas**, sem problema bloqueante, sem erro de compilação e sem violação da constituição, mesclar a feature na `main` (as ressalvas, como sugestões e problemas não bloqueantes, são relatadas ao desenvolvedor, mas não impedem a mesclagem):
-    - Condições: a revisão cobriu a versão exata enviada; a `main` está atualizada com o remoto; o diretório da `main` não tem alterações não commitadas (se tiver, parar e relatar, sem descartar nada).
-    - Mesclagem local com commit de merge (sem fast-forward), mensagem `Merge feature/<nome>`, na ordem em que as branches foram revisadas.
-    - Se houver conflito, **parar** e relatar; não resolver sozinho. Veredito "reprovada": **não mesclar**, e relatar o motivo. Ao mesclar com ressalvas, listar as ressalvas no relatório final.
-    - Não enviar a `main` ao remoto, não apagar branches nem worktrees: isso só ocorre com pedido explícito do desenvolvedor.
+2. **Verificar a aplicação:** compilar o projeto e conferir se há erro de compilação ou de debug. Se houver, **não commitar nem fazer pull**: relatar o erro, com arquivo e local, e encerrar.
+3. **Usar a branch `dev`:** se não estiver nela, mudar para `dev` levando as alterações pendentes. Se `dev` não existir, criá-la a partir da `main` e publicá-la no remoto.
+4. **Sincronizar antes do commit:** fazer fetch, pull e push da `dev` (o push envia commits locais ainda pendentes), preservando as alterações não commitadas.
+5. **Commitar:** adicionar as alterações e commitar com a mensagem conforme as regras abaixo, separando a documentação conforme a seção "Separação de contexto".
+6. **Sincronizar depois do commit:** fazer fetch e pull da `dev`; se o pull trouxer novidades, compilar novamente; então fazer o push. Se a compilação falhar, não enviar e relatar (o commit fica apenas local).
+7. **Relatar:** mostrar a mensagem usada e o identificador de cada commit, e o resultado da sincronização.
+
+Se houver conflito em qualquer passo, **parar** e relatar; não resolver sozinho nem forçar.
+
+## Separação de contexto
+
+Alterações em skills, CHANGELOG, constituição e demais documentação (a pasta `.claude/` e outros arquivos de documentação) vão em um **commit isolado**, do tipo `docs`, sempre na própria branch `dev`.
+
+- Há documentação e código: dois commits, primeiro o do código e depois o da documentação.
+- Há só documentação: um commit `docs`.
+- Há só código: um único commit.
+
+Esta é a única separação: o código não é dividido por funcionalidade.
 
 ## Regras da mensagem de commit
 
-- Padrão Conventional Commits, **em inglês**: tipo, escopo opcional e resumo curto no imperativo (tipos: feat, fix, docs, refactor, style, chore, build, ci, test).
-- Resumo com até cerca de 72 caracteres, sem ponto final.
-- Corpo opcional explicando o *porquê*, quando não for óbvio.
-- Uma única intenção por commit.
-- Sem misturar português e inglês.
+- Padrão Conventional Commits. O **tipo** em inglês: feat, fix, docs, refactor, style, chore, build, ci, test etc. (escopo opcional).
+- O **texto** em português (pt-BR).
+- Primeira linha: tipo e resumo breve do que foi feito.
+- Corpo: explicação detalhada em lista numerada por assunto, cada assunto com seus itens. Nomes e termos em destaque ficam entre crases.
+- Quando houver mais de um tipo de alteração, o tipo da primeira linha é o da alteração principal.
+
+Exemplo:
+
+```text
+feat: implementado menu vertical
+
+1. `Menu lateral`:
+- adicionado botão de clique para rota `/menu`
+- adicionado barra vertical para separação de contextos
+
+2. `Outra informação`:
+- informação 1
+- informação com `destaque` de alguma coisa
+```
+
+## Bloqueios
+
+O **único** motivo para não fazer o commit e o pull é a aplicação não compilar ou apresentar erro de debug. Lint, formatação, revisão de código e conformidade com a especificação não bloqueiam.
 
 ## Proibições
 
-- Commitar arquivos que provavelmente contêm segredos (credenciais, variáveis de ambiente) ou arquivos gerados (dependências, saída de build).
-- Commitar direto na `main` (a `main` só recebe commits de merge, e apenas conforme o passo 10), forçar envio, reescrever histórico publicado, pular verificações do repositório.
-- Mesclar feature com veredito "reprovada", ou sem a revisão ter sido feita.
+- Incluir no commit arquivos que provavelmente contêm segredos (credenciais, variáveis de ambiente) ou arquivos gerados (dependências, saída de build): eles ficam de fora e são citados no relatório.
+- Commitar ou mesclar na `main`.
+- Forçar envio, reescrever histórico publicado ou pular verificações do repositório.
 - Resolver conflitos ou erros alterando código.
 
 ## Registro

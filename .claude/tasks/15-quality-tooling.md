@@ -4,7 +4,7 @@ Constituição, seções 4, 5 e 8. Situação: **parcial**.
 
 ## Fluxo e padronização
 - [ X ] Configuração de editor (indentação e finais de linha).
-- [ X ] Skills /commit e /feature-review-constitution.
+- [ X ] Skill /commit.
 - [   ] Escolher a ferramenta de lint e registrar na STACK. **[detalhar]**
 - [   ] Escolher a ferramenta de formatação e registrar na STACK. **[detalhar]**
 - [   ] Hook de pré-commit com lint e formatação.
